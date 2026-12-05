@@ -11,7 +11,7 @@ TAG2 = '같은 조건에서 비교한 숫자로 정합니다.'
 STACK_LINE = ['Java 17', 'Spring Boot', 'MyBatis', 'MySQL', 'Spring AI']
 
 # 프로필에 걸 노션 포트폴리오. 'a': 결과 중심, 'b': 문제 정의 → 의사결정 → 해결
-VERSION = 'a'
+VERSION = 'b'
 NOTION = {
     'a': dict(port='https://www.notion.so/42c149f9605d813d80e5ec9a5a9f11e8', main='https://www.notion.so/42b149f9605d81c097d4ddc0fce3b716'),
     'b': dict(port='https://www.notion.so/42c149f9605d8154af04e67ce3b95f12', main='https://www.notion.so/42c149f9605d81ec8143fb65940c1932'),

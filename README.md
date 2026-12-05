@@ -30,7 +30,7 @@
   <img alt="대표 프로젝트" src="assets/title-projects-light.svg" width="100%">
 </picture>
 
-<a href="https://www.notion.so/42b149f9605d811cabc2dd81f7ee950c">
+<a href="https://www.notion.so/42c149f9605d81b88fd7f8982a80bf2c">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-masil-dark.svg">
   <img alt="마실 — 전국 관광정보 기반 여행 일정 서비스와 AI 여행 도우미. 2026.10–11 · SSAFY 관통 프로젝트 · 2명 · 팀장. 0건 관광정보 49,793건 동기화 후 공식 목록과 대조한 불일치 / 41%↓ 다중 Tool 질문 토큰, auto 방식 대비 (응답 시간 62%↓) / 168개 전환 후 기존 테스트 통과 (Java 24개, JS 144개)" src="assets/project-masil-light.svg" width="100%">
@@ -56,7 +56,7 @@
   <img alt="그 밖의 프로젝트" src="assets/title-more-light.svg" width="100%">
 </picture>
 
-<a href="https://www.notion.so/42b149f9605d8127b060fe326c827c7b">
+<a href="https://www.notion.so/42c149f9605d8186a08cd11d86f64e55">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/more-1-dark.svg">
   <img alt="광주 한 끼 길잡이 — 광주 음식점 공공데이터 RAG 챗봇. 팀 평가 15문항 통과 11 → 15개 (검색 개선 1, 없는 정보 안내 규칙 3)" src="assets/more-1-light.svg" width="100%">
@@ -102,4 +102,4 @@
   <img alt="이원희 · Mojaling" src="assets/footer-light.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://www.notion.so/42c149f9605d813d80e5ec9a5a9f11e8">노션 포트폴리오</a> · <a href="https://www.notion.so/42b149f9605d81c097d4ddc0fce3b716">프로젝트 정리 페이지</a></p>
+<p align="center"><a href="https://www.notion.so/42c149f9605d8154af04e67ce3b95f12">노션 포트폴리오</a> · <a href="https://www.notion.so/42c149f9605d81ec8143fb65940c1932">프로젝트 정리 페이지</a></p>
